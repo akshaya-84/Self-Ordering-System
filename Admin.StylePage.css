@@ -1,0 +1,389 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+  }
+  
+  /* Admin Homepage */
+  #admin-homepage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  
+  #admin-homepage nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    background-color: rgb(68, 66, 66);
+    padding: 20px;
+  }
+  
+  #admin-homepage .logo {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  
+  #admin-homepage .logo h1 {
+    color: rgb(216, 212, 211);
+    font-size: 24px;
+  }
+  
+  #admin-homepage .logo img {
+    width: 80px;
+    height: 80px;
+  }
+  
+  #admin-homepage nav ul {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 20px;
+    list-style: none;
+  }
+  
+  #admin-homepage nav ul li a {
+    color: white;
+    font-size: 18px;
+    text-decoration: none;
+  }
+  
+  #admin-homepage nav ul li a:hover {
+    color: orangered;
+  }
+  
+  #admin-homepage nav button {
+    padding: 10px 20px;
+  }
+  
+  /* Admin Food Page */
+  .admin-foodpage {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .manage-food {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid orangered;
+    background-color: orangered;
+    padding: 20px;
+    width: 100%;
+  }
+  
+  .addfood {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 45%;
+    border: 1px solid orangered;
+    background-color: white;
+    padding: 30px;
+    border-radius: 20px;
+    box-shadow: 4px 4px 2px 2px rgb(245, 242, 242);
+  }
+  
+  .addfood form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+  }
+  
+  .addfood form div {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .addfood form input,
+  textarea,
+  select {
+    padding: 5px 10px;
+    width: 70%;
+    border-radius: 10px;
+    outline: none;
+    border: 1px solid gray;
+  }
+  
+  /* Categories */
+  .categories {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+    padding: 20px;
+    width: 55%;
+    color: black;
+  }
+  
+  .categories .category-filter {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 20px;
+    width: 85%;
+  }
+  
+  .categories .category-filter button {
+    padding: 10px 20px;
+    transition: background-color 0.3s, color 0.3s;
+    cursor: pointer;
+    font-size: 16px;
+    background-color: white;
+    color: black;
+  }
+  
+  .categories .category-filter button.active {
+    background-color: green;
+    color: white;
+    font-weight: bold;
+  }
+  
+  /* Table Availability */
+  .admin-table-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+  }
+  
+  .admin-table-container .table-list {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 10px;
+    width: 100%;
+  }
+  
+  .table-list ul {
+    width: 90%;
+    max-width: 600px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 10px;
+    list-style: none;
+    padding: 0;
+  }
+  
+  .table {
+    padding: 10px 15px;
+    border-radius: 5px;
+    text-align: center;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+    color: white;
+  }
+  
+  .table-list li {
+    padding: 15px 20px;
+    font-size: 18px;
+  }
+  
+  .available {
+    background-color: green;
+  }
+  
+  .pending {
+    background-color: yellow;
+    color: black;
+  }
+  
+  .booked {
+    background-color: red;
+  }
+  
+  /* Admin Orders */
+  .accepetence-page {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    padding: 20px;
+    width: 100%;
+  }
+  
+  .accepted-order {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    width: 100%;
+  }
+  
+  .acceptence {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    padding: 20px;
+    width: 100%;
+    max-width: 400px;
+  }
+  
+
+  /*! --------------------- ADMIN-LOGIN PAGE ----------------- */
+.login-card{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 100vh;
+  gap: 30px;
+}
+
+.login-card form{
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  border: 2px solid orangered;
+  padding: 30px;
+  border-radius: 15px;
+  gap: 25px;
+}
+
+.login-card input{
+  padding: 10px;
+  width: 400px;
+  border-radius: 10px;
+  outline: none;
+  border: 1px solid gray;
+}
+
+.login-card button{
+  padding: 10px;
+  width: 200px;
+  border-radius:10px;
+}
+
+
+  /* Responsive Design */
+  @media (max-width: 1024px) {
+    #admin-homepage nav {
+      flex-direction: column;
+      padding: 15px;
+    }
+  
+    #admin-homepage nav ul {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    .manage-food {
+      flex-direction: column;
+      gap: 20px;
+    }
+  
+    .addfood,
+    .categories {
+      width: 80%;
+    }
+  
+    .table-list ul {
+      width: 100%;
+    }
+  }
+  
+  @media (max-width: 768px) {
+    #admin-homepage nav {
+      padding: 10px;
+    }
+  
+    #admin-homepage .logo img {
+      width: 60px;
+      height: 60px;
+    }
+  
+    .manage-food {
+      flex-direction: column;
+    }
+  
+    .addfood,
+    .categories {
+      width: 90%;
+    }
+  
+    .table-list ul {
+      flex-direction: column;
+      width: 100%;
+    }
+  
+    .table {
+      width: 100%;
+      text-align: center;
+    }
+  
+    .acceptence {
+      width: 90%;
+    }
+  }
+  
+  @media (max-width: 480px) {
+    #admin-homepage nav {
+      flex-direction: column;
+      align-items: center;
+      padding: 10px;
+    }
+  
+    #admin-homepage .logo h1 {
+      font-size: 18px;
+    }
+  
+    #admin-homepage .logo img {
+      width: 50px;
+      height: 50px;
+    }
+  
+    #admin-homepage nav ul {
+      flex-direction: column;
+      gap: 10px;
+    }
+  
+    .manage-food {
+      flex-direction: column;
+      padding: 10px;
+    }
+  
+    .addfood {
+      width: 95%;
+      padding: 15px;
+    }
+  
+    .categories {
+      width: 100%;
+    }
+  
+    .categories .category-filter {
+      gap: 10px;
+    }
+  
+    .table-list ul {
+      flex-direction: column;
+    }
+  
+    .table {
+      width: 100%;
+      font-size: 18px;
+    }
+  
+    .acceptence {
+      width: 100%;
+      padding: 10px;
+    }
+  }
+  
